@@ -30,7 +30,7 @@ end
 ---
 ---@~english Check if mouse button is pressed.
 ---
----@param button number 可取0/1/2，分别对应鼠标左键/中键/右键 | specifies button to check. 0/1/2 correspond to left/middle/right.
+---@param button number 可取1/2/3/4/5，分别对应鼠标左键/右键/中键/X1/X2 | specifies button to check. 1/2/3/4/5 correspond to left/right/middle/X1/X2.
 ---@return boolean
 function GetMouseState(button)
 end
